@@ -30,3 +30,33 @@ $toggleBtns.forEach($toggleBtn => {
 
 
 
+const username = localStorage.getItem("username");
+
+const authSection = document.querySelector("#auth-section");
+
+
+if(username && authSection){
+
+    authSection.innerHTML = `
+
+        <span class="label-medium user-name">
+            ${username}
+        </span>
+
+        <button class="btn btn-fill label-medium" id="logout-btn">
+            Logout
+        </button>
+
+    `;
+
+
+    document.querySelector("#logout-btn")
+    .addEventListener("click",()=>{
+
+        localStorage.removeItem("username");
+
+        window.location.reload();
+
+    });
+
+}
