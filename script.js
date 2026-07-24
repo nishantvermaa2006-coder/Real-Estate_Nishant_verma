@@ -39,8 +39,8 @@ if(username && authSection){
 
     authSection.innerHTML = `
 
-        <span class="label-medium user-name">
-            ${username}
+        <span class="user-profile">
+            👤 ${username}
         </span>
 
         <button class="btn btn-fill label-medium" id="logout-btn">

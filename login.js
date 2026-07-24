@@ -13,7 +13,9 @@ form.addEventListener("submit",(e)=>{
     if(email && password){
 
         // Save username
-        localStorage.setItem("username", email);
+    const username = email.split("@")[0];
+
+    localStorage.setItem("username", username);
 
 
         // Go to home page
